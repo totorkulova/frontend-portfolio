@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Обо мне</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Обо мне</h1>
+  
+  <nav>
+  <input type="checkbox" id="burger" class="burger-checkbox">
+  <label for="burger" class="burger-label" aria-label="Открыть меню">☰</label>
+  <ul>
+    <li><a href="index.html">Главная</a></li>
+    <li><a href="about.html">Обо мне</a></li>
+    <li><a href="friends.html">Друзья</a></li>
+    <li><a href="hobbies.html">Увлечения</a></li>
+    <li><a href="group.html">Группа</a></li>
+    <li><a href="sps.html">СПС</a></li>
+  </ul>
+</nav>
+</header>
+<main>
+
+<section>
+  <h2>Немного обо мне</h2>
+  <article class="about-grid">
+    <img src="images/about.jpg" alt="Моя фотография">
+    <h3>Моя биография</h3>
+    <p>Меня зовут Айхан. Я студентка СКФУ. В свободное время я занимаюсь своими увлечениями и общаюсь с друзьями.</p>
+    <div id="bio-details" class="toggle-content"><p>Я изучаю веб-разработку и учусь создавать современные сайты с использованием HTML и CSS.</p><p>Мне интересно осваивать новые технологии и применять их на практике.</p></div>
+    <button type="button" id="details-button" aria-expanded="true">Скрыть подробности</button>
+    <blockquote>Изучение новых технологий открывает возможности для развития и реализации интересных проектов.</blockquote>
+  </article>
+</section>
+<section id="skills">
+  <h2>Мои навыки</h2>
+  <p>Я изучаю <span class="important">HTML и CSS</span>. Эти технологии помогают мне создавать веб-страницы.</p>
+  <p class="highlight">В дальнейшем я планирую совершенствовать свои навыки в области веб-разработки.</p>
+  <div class="table-wrapper"><table>
+    <caption>Таблица навыков</caption>
+    <thead><tr><th>Навык</th><th>Уровень</th><th>Год освоения</th></tr></thead>
+    <tbody><tr><td>HTML</td><td>Высокий</td><td>2024</td></tr><tr><td>CSS</td><td>Базовый</td><td>2024</td></tr><tr><td>JavaScript</td><td>Базовый</td><td>2024</td></tr></tbody>
+  </table></div>
+</section>
+<aside><h2>Мой профиль</h2><p>Подробнее обо мне можно узнать в <a href="https://github.com/totorkulova" target="_blank" rel="noopener noreferrer">GitHub</a>.</p></aside>
+
+</main>
+<footer><p>© 2026 Мой личный сайт</p>  <div class="footer-tools">
+    <button type="button" id="theme-toggle" class="small-button">🌙 Тёмная тема</button>
+    <span class="clock-label">Текущее время: <time id="site-clock">--:--:--</time></span>
+  </div>
+</footer>
+  <script src="script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Моя группа</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Моя учебная группа</h1>
+  
+  <nav>
+  <input type="checkbox" id="burger" class="burger-checkbox">
+  <label for="burger" class="burger-label" aria-label="Открыть меню">☰</label>
+  <ul>
+    <li><a href="index.html">Главная</a></li>
+    <li><a href="about.html">Обо мне</a></li>
+    <li><a href="friends.html">Друзья</a></li>
+    <li><a href="hobbies.html">Увлечения</a></li>
+    <li><a href="group.html">Группа</a></li>
+    <li><a href="sps.html">СПС</a></li>
+  </ul>
+</nav>
+</header>
+<main>
+
+<section>
+  <h2>Наша группа</h2><p>Я учусь в группе ПИЖ-б-о-26-2.</p>
+  <h2>Студенты группы</h2>
+  <label for="student-search">Поиск студента по фамилии:</label><input type="search" id="student-search" placeholder="Начните вводить фамилию">
+  <div class="group-layout">
+    <article class="card"><h3>Игнатова Анастасия</h3></article>
+    <article class="card"><h3>Мовзалевская Валентина</h3></article>
+    <article class="card"><h3>Тоторкулова Айхан</h3></article>
+    <article class="card"><h3>Тукаева Анастасия</h3></article>
+  </div>
+  <img src="images/group.jpg" alt="Фотография моей учебной группы">
+  <p>Здесь можно разместить информацию о моей учебной группе, специальности и одногруппниках.</p>
+</section>
+<section><h2>Расписание занятий</h2><button type="button" id="schedule-toggle" aria-expanded="true">Скрыть расписание</button><div id="schedule-content"><div class="table-wrapper"><table>
+  <caption>Расписание на неделю</caption>
+  <thead><tr><th>День</th><th>Время</th><th>Предмет</th></tr></thead>
+  <tbody>
+    <tr><td rowspan="2">Понедельник</td><td>8:00–09:30</td><td>Английский язык</td></tr>
+    <tr><td>09:40–11:10</td><td>Введение в программирование и алгоритмы</td></tr>
+    <tr><td rowspan="2">Вторник</td><td>8:00–09:30</td><td>История России</td></tr>
+    <tr><td>09:40–11:10</td><td>Информационные технологии и программирование</td></tr>
+    <tr><td rowspan="2">Среда</td><td>15:00–16:30</td><td>Введение в программирование и алгоритмы</td></tr>
+    <tr><td>16:50–18:20</td><td>Информационные технологии и программирование</td></tr>
+  </tbody>
+  <tfoot><tr><td colspan="3">Всего занятий: 6</td></tr></tfoot>
+</table></div></div></section>
+<aside><h2>Учёба</h2><p>Мы вместе изучаем различные дисциплины и выполняем практические задания.</p></aside>
+
+</main>
+<footer><p>© 2026 Мой личный сайт</p>  <div class="footer-tools">
+    <button type="button" id="theme-toggle" class="small-button">🌙 Тёмная тема</button>
+    <span class="clock-label">Текущее время: <time id="site-clock">--:--:--</time></span>
+  </div>
+</footer>
+  <script src="script.js" defer></script>
+</body>
+</html>

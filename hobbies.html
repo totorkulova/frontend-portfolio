@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Увлечения</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Мои увлечения</h1>
+  
+  <nav>
+  <input type="checkbox" id="burger" class="burger-checkbox">
+  <label for="burger" class="burger-label" aria-label="Открыть меню">☰</label>
+  <ul>
+    <li><a href="index.html">Главная</a></li>
+    <li><a href="about.html">Обо мне</a></li>
+    <li><a href="friends.html">Друзья</a></li>
+    <li><a href="hobbies.html">Увлечения</a></li>
+    <li><a href="group.html">Группа</a></li>
+    <li><a href="sps.html">СПС</a></li>
+  </ul>
+</nav>
+</header>
+<main>
+
+<section>
+  <h2>Изучение языков</h2>
+  <div class="interactive-gallery">
+    <img id="main-gallery-image" src="images/hobby.jpg" alt="Мои увлечения" class="main-gallery-image">
+    <div class="gallery-thumbnails" aria-label="Миниатюры галереи">
+      <button type="button" class="thumb-button" data-image="images/hobby.jpg" data-alt="Изучение языков">Фото 1</button>
+      <button type="button" class="thumb-button" data-image="images/index.jpg" data-alt="Мои интересы">Фото 2</button>
+      <button type="button" class="thumb-button" data-image="images/about.jpg" data-alt="Моё хобби">Фото 3</button>
+    </div>
+    <div class="slider-controls"><button type="button" id="gallery-prev">← Назад</button><button type="button" id="gallery-next">Вперёд →</button><span id="gallery-counter">1 / 3</span></div>
+  </div>
+  <div class="gallery">
+    <article class="card"><h3>Английский</h3><p>Изучение иностранной речи, грамматики и расширение словарного запаса.</p></article>
+    <article class="card"><h3>Арабский</h3><p>Знакомство с новым языком, письменностью и культурой.</p></article>
+    <article class="card"><h3>Испанский</h3><p>Изучение произношения, лексики и разговорных выражений.</p></article>
+  </div>
+</section>
+<section><h2>Чтение классической литературы</h2><p>Чтение произведений мировой классики помогает узнавать разные эпохи, характеры и взгляды на мир.</p></section>
+<section><h2>Судоку</h2><p>Логические головоломки развивают внимательность, усидчивость и умение анализировать.</p></section>
+<section><h2>Скрапбукинг</h2><p>Создание памятных альбомов позволяет сохранять фотографии и важные события в творческой форме.</p></section>
+<section><h2>Мои хобби в таблице</h2>
+  <div class="table-wrapper"><table>
+    <caption>Список увлечений</caption>
+    <thead><tr><th>Название</th><th>Описание</th><th>Оценка</th></tr></thead>
+    <tbody>
+      <tr><td>Изучение языков</td><td>Английский, арабский, испанский</td><td>10/10</td></tr>
+      <tr><td>Классическая литература</td><td>Чтение произведений мировой классики</td><td>10/10</td></tr>
+      <tr><td>Судоку</td><td>Логические головоломки</td><td>10/10</td></tr>
+      <tr><td>Скрапбукинг</td><td>Создание памятных альбомов</td><td>10/10</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="interactive-map-section">
+  <h2>Интерактивная карта</h2>
+  <p>Нажмите на поле, чтобы поставить или переместить метку. Координаты отображаются в процентах от размеров области.</p>
+  <div id="click-map" class="click-map" role="application" aria-label="Интерактивная карта. Нажмите, чтобы поставить метку"><span class="map-hint">Нажмите в любом месте карты</span></div>
+  <p id="map-coordinates" aria-live="polite">Метка ещё не установлена.</p>
+</section>
+<section class="todo-section">
+  <h2>Мой список задач</h2>
+  <p>Добавляйте задачи, отмечайте выполненные и удаляйте ненужные. Список сохраняется в браузере.</p>
+  <div class="todo-controls"><label for="todo-input">Новая задача:</label><input type="text" id="todo-input" placeholder="Например, прочитать главу книги"><button type="button" id="todo-add">Добавить задачу</button></div>
+  <ul id="todo-list" class="todo-list"></ul>
+  <p id="todo-empty">Пока задач нет.</p>
+</section>
+</main>
+<footer><p>© 2026 Мой личный сайт</p>  <div class="footer-tools">
+    <button type="button" id="theme-toggle" class="small-button">🌙 Тёмная тема</button>
+    <span class="clock-label">Текущее время: <time id="site-clock">--:--:--</time></span>
+  </div>
+</footer>
+  <script src="script.js" defer></script>
+</body>
+</html>

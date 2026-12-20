@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>СПС — Big Data и Data Lake</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>СПС</h1>
+  <p>Обработка больших данных и аналитические технологии</p>
+  <nav>
+  <input type="checkbox" id="burger" class="burger-checkbox">
+  <label for="burger" class="burger-label" aria-label="Открыть меню">☰</label>
+  <ul>
+    <li><a href="index.html">Главная</a></li>
+    <li><a href="about.html">Обо мне</a></li>
+    <li><a href="friends.html">Друзья</a></li>
+    <li><a href="hobbies.html">Увлечения</a></li>
+    <li><a href="group.html">Группа</a></li>
+    <li><a href="sps.html">СПС</a></li>
+  </ul>
+</nav>
+</header>
+<main>
+
+<section class="sps-interactive-panel">
+  <h2>Интерактивная архитектура системы</h2>
+  <p>Выберите уровень архитектуры. Схема и описание изменятся без перезагрузки страницы; выбранный уровень запоминается в браузере.</p>
+  <div class="architecture-controls" role="group" aria-label="Уровни архитектуры">
+    <button type="button" class="architecture-tab active" data-level="context">Контекст</button>
+    <button type="button" class="architecture-tab" data-level="containers">Контейнеры</button>
+    <button type="button" class="architecture-tab" data-level="components">Компоненты</button>
+  </div>
+  <div id="architecture-view" class="architecture-view" data-level="context">
+    <article class="architecture-node"><strong>Источники данных</strong><span>SQM · TTM · NRI</span></article>
+    <div class="architecture-connector">↓</div>
+    <article class="architecture-node"><strong>Платформа Big Data</strong><span>Сбор, хранение и обработка</span></article>
+    <div class="architecture-connector">↓</div>
+    <article class="architecture-node"><strong>Пользователи аналитики</strong><span>Отчёты и мониторинг</span></article>
+  </div>
+  <p id="architecture-description" aria-live="polite">Контекстный уровень показывает внешние источники и пользователей платформы.</p>
+  <label for="component-filter">Фильтр реестра компонентов:</label>
+  <input type="search" id="component-filter" placeholder="Введите тип или технологию">
+  <div class="table-wrapper"><table id="component-table">
+    <caption>Реестр компонентов системы</caption>
+    <thead><tr><th>Компонент</th><th>Тип</th><th>Технология</th></tr></thead>
+    <tbody>
+      <tr><td>Сборщик SQM</td><td>Источник</td><td>API</td></tr>
+      <tr><td>Обработчик TTM</td><td>Обработка</td><td>JavaScript</td></tr>
+      <tr><td>Адаптер NRI</td><td>Интеграция</td><td>REST</td></tr>
+      <tr><td>Data Lake</td><td>Хранилище</td><td>Object Storage</td></tr>
+      <tr><td>Аналитическая панель</td><td>Визуализация</td><td>HTML/CSS</td></tr>
+    </tbody>
+  </table></div>
+  <h3>Конфигурирование аналитического параметра</h3>
+  <form id="config-form" novalidate>
+    <label for="parameter-name">Название параметра:</label><input type="text" id="parameter-name" required placeholder="Доступность услуг">
+    <small class="field-error" id="parameter-name-error"></small>
+    <label for="threshold-value">Пороговое значение (%):</label><input type="number" id="threshold-value" min="0" max="100" required placeholder="99">
+    <small class="field-error" id="threshold-error"></small>
+    <button type="submit">Сохранить параметр</button>
+    <p id="config-result" class="form-success" aria-live="polite"></p>
+  </form>
+</section>
+<section class="sps-intro">
+  <h2>Обработка больших данных и Data Lake</h2>
+  <p>Современные информационные системы ежедневно формируют большие объёмы данных. Для их хранения, обработки и анализа применяются технологии Big Data и Data Lake.</p>
+  <p>Интеграция различных источников информации позволяет объединять данные, выявлять закономерности, оценивать качество услуг и формировать аналитические показатели для принятия управленческих решений.</p>
+</section>
+<section><h2>1. Что такое Big Data?</h2>
+  <p>Big Data (большие данные) — это совокупность больших и разнообразных массивов информации, обработка которых требует специальных технологий и инструментов.</p>
+  <p>Основные характеристики больших данных:</p>
+  <div class="sps-cards">
+    <article class="sps-card"><h3>Volume</h3><p>Большой объём информации, поступающей из разных источников.</p></article>
+    <article class="sps-card"><h3>Velocity</h3><p>Высокая скорость поступления и обработки данных.</p></article>
+    <article class="sps-card"><h3>Variety</h3><p>Разнообразие форматов: таблицы, текст, журналы событий и другие данные.</p></article>
+    <article class="sps-card"><h3>Veracity</h3><p>Достоверность и качество информации.</p></article>
+  </div>
+</section>
+<section><h2>2. Технология Data Lake</h2>
+  <p>Data Lake (озеро данных) — это централизованное хранилище, предназначенное для сбора больших объёмов информации в исходном или преобразованном виде.</p>
+  <p>В отличие от традиционных хранилищ, Data Lake позволяет сохранять структурированные, полуструктурированные и неструктурированные данные.</p>
+  <h3>Основные этапы работы Data Lake:</h3>
+  <div class="sps-cards">
+    <article class="sps-card"><h3>1. Сбор данных</h3><p>Получение информации из различных информационных систем.</p></article>
+    <article class="sps-card"><h3>2. Хранение</h3><p>Размещение информации в едином хранилище.</p></article>
+    <article class="sps-card"><h3>3. Обработка</h3><p>Очистка, объединение и преобразование поступивших данных.</p></article>
+    <article class="sps-card"><h3>4. Анализ</h3><p>Построение показателей, отчётов и аналитических моделей.</p></article>
+  </div>
+</section>
+<section><h2>3. Интеграция с системами SQM, TTM и NRI</h2>
+  <p>Для комплексного анализа деятельности информационной и телекоммуникационной инфраструктуры Data Lake может объединять информацию из нескольких специализированных систем.</p>
+  <div class="sps-cards">
+    <article class="sps-card"><h3>SQM — Service Quality Management</h3><p>Система управления качеством услуг. Используется для анализа качества обслуживания, оценки доступности сервисов и выявления отклонений от установленных показателей.</p></article>
+    <article class="sps-card"><h3>TTM — Trouble Ticket Management</h3><p>Система управления заявками и инцидентами. Содержит информацию о зарегистрированных неисправностях, сроках устранения проблем, статусах заявок и причинах сбоев.</p></article>
+    <article class="sps-card"><h3>NRI — Network Resource Inventory</h3><p>Система учёта сетевых ресурсов. Содержит сведения об оборудовании, сетевых элементах, соединениях и инфраструктурных ресурсах.</p></article>
+  </div>
+  <p>Объединение информации из этих систем позволяет сопоставлять качество услуг, инциденты и состояние сетевой инфраструктуры.</p>
+</section>
+<section><h2>4. Схема интеграции данных</h2>
+  <div class="sps-flow" id="sps-flow-map">
+    <div class="sps-flow-item">SQM</div><div class="sps-flow-item">TTM</div><div class="sps-flow-item">NRI</div>
+  </div>
+  <div class="data-flow"></div><div class="sps-arrow">↓</div>
+  <div class="sps-data-lake"><h3>DATA LAKE</h3><p>Общее хранилище данных</p></div>
+  <div class="data-flow"></div><div class="sps-arrow">↓</div>
+  <div class="sps-analysis"><h3>Обработка и аналитика</h3><p>Очистка, объединение и анализ информации</p></div>
+  <div class="data-flow"></div><div class="sps-arrow">↓</div>
+  <div class="sps-result"><h3>Аналитические показатели</h3><p>Отчёты, графики и управленческие решения</p></div>
+</section>
+<section><h2>5. Построение аналитических параметров</h2>
+  <p>Аналитические параметры представляют собой показатели, которые позволяют оценивать состояние системы, качество предоставляемых услуг и эффективность работы инфраструктуры.</p>
+  <div class="sps-cards">
+    <article class="sps-card"><h3>Доступность услуг</h3><p>Оценка времени доступности сервисов для пользователей.</p></article>
+    <article class="sps-card"><h3>Количество инцидентов</h3><p>Подсчёт зарегистрированных неисправностей за выбранный период.</p></article>
+    <article class="sps-card"><h3>Время устранения</h3><p>Оценка продолжительности устранения зарегистрированных проблем.</p></article>
+    <article class="sps-card"><h3>Загрузка ресурсов</h3><p>Анализ использования сетевого оборудования и инфраструктуры.</p></article>
+  </div>
+  <p>Полученные параметры могут использоваться для построения аналитических панелей, мониторинга состояния системы и выявления потенциальных проблем.</p>
+</section>
+<section><h2>6. Пример панели телеметрии</h2>
+  <p>Анимация помогает быстро заметить изменение показателей и состояние системы. Значения ниже приведены как демонстрационный пример интерфейса.</p>
+  <div class="telemetry-grid">
+    <div class="metric"><span>Доступность</span><strong>99,8%</strong><span class="status status-normal">Норма</span></div>
+    <div class="metric"><span>Инциденты</span><strong>12</strong><span class="status status-warning">Предупреждение</span></div>
+    <div class="metric"><span>Критические события</span><strong>2</strong><span class="status status-alarm">Тревога</span></div>
+  </div>
+  <div class="marquee"><span>МОНИТОРИНГ СИСТЕМЫ • ПОТОК ДАННЫХ • АНАЛИЗ ТЕЛЕМЕТРИИ • МОНИТОРИНГ СИСТЕМЫ •</span></div>
+</section>
+<section><h2>7. Преимущества использования Data Lake</h2>
+  <ul><li>Централизованное хранение информации.</li><li>Объединение данных из разных информационных систем.</li><li>Возможность обработки больших объёмов информации.</li><li>Повышение качества аналитики.</li><li>Выявление закономерностей и проблем.</li><li>Поддержка принятия управленческих решений.</li></ul>
+</section>
+<section><h2>Заключение</h2>
+  <p>Использование технологий Big Data и Data Lake позволяет объединять информацию из систем SQM, TTM и NRI, формировать единое информационное пространство и строить аналитические параметры.</p>
+  <p>Такой подход способствует повышению эффективности мониторинга, улучшению качества услуг и более обоснованному принятию решений.</p>
+</section>
+
+</main>
+<footer><p>© 2026 Мой личный сайт</p>  <div class="footer-tools">
+    <button type="button" id="theme-toggle" class="small-button">🌙 Тёмная тема</button>
+    <span class="clock-label">Текущее время: <time id="site-clock">--:--:--</time></span>
+  </div>
+</footer>
+  <script src="script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Главная</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Мой сайт</h1>
+  
+  <nav>
+  <input type="checkbox" id="burger" class="burger-checkbox">
+  <label for="burger" class="burger-label" aria-label="Открыть меню">☰</label>
+  <ul>
+    <li><a href="index.html">Главная</a></li>
+    <li><a href="about.html">Обо мне</a></li>
+    <li><a href="friends.html">Друзья</a></li>
+    <li><a href="hobbies.html">Увлечения</a></li>
+    <li><a href="group.html">Группа</a></li>
+    <li><a href="sps.html">СПС</a></li>
+  </ul>
+</nav>
+</header>
+<main>
+
+<div class="home-layout">
+  <section>
+    <h2>Основные разделы</h2>
+    <p>Добро пожаловать на мой сайт! Здесь можно узнать обо мне, моих друзьях, увлечениях и учебной группе.</p>
+    <button type="button" id="greet-button">Показать приветствие</button>
+    <ul class="features-list">
+      <li>Главная — важная информация</li><li>Обо мне</li><li>Друзья</li><li>Увлечения</li><li>Группа</li><li>СПС</li>
+    </ul>
+    <img src="images/index.jpg" alt="Изображение главной страницы">
+    <p>Моя учебная группа: <strong>ПИЖ-б-о-26-2</strong></p>
+  </section>
+  <article>
+    <h3>Последние новости</h3>
+    <p>Здесь размещается интересная информация о моей жизни и учёбе.</p>
+  </article>
+  <aside><h3>Моя социальная сеть</h3><a href="https://github.com/totorkulova" target="_blank" rel="noopener noreferrer">GitHub</a></aside>
+</div>
+<section class="form-section">
+  <h2>Подписка на новости</h2>
+  <form action="#" method="post">
+    <label for="subscribe-email">Ваш email:</label>
+    <input type="email" id="subscribe-email" name="email" placeholder="example@mail.ru" required>
+    <button type="submit">Подписаться</button>
+  </form>
+</section>
+<section class="form-section">
+  <h2>Обратная связь</h2>
+  <form id="feedback-form" action="#" method="post" novalidate>
+    <fieldset><legend>Ваше сообщение</legend>
+      <label for="fb-name">Имя:</label><input type="text" id="fb-name" name="name" placeholder="Иван" minlength="2" required><small class="field-error" id="fb-name-error"></small>
+      <label for="fb-email">Email:</label><input type="email" id="fb-email" name="email" placeholder="example@mail.ru" required><small class="field-error" id="fb-email-error"></small>
+      <label for="fb-topic">Тема:</label><input type="text" id="fb-topic" name="topic" placeholder="Тема сообщения" required><small class="field-error" id="fb-topic-error"></small>
+      <label for="fb-message">Сообщение:</label><textarea id="fb-message" name="message" rows="5" placeholder="Введите сообщение..." required></textarea><small class="field-error" id="fb-message-error"></small>
+      <p><input type="checkbox" id="fb-consent" name="consent" required><label for="fb-consent">Согласен на обработку данных</label></p>
+      <button type="submit">Отправить</button><button type="reset">Очистить</button>
+    </fieldset>
+    <p id="form-success" class="form-success" aria-live="polite"></p>
+  </form>
+</section>
+</main>
+<footer><p>© 2026 Мой личный сайт</p>  <div class="footer-tools">
+    <button type="button" id="theme-toggle" class="small-button">🌙 Тёмная тема</button>
+    <span class="clock-label">Текущее время: <time id="site-clock">--:--:--</time></span>
+  </div>
+</footer>
+  <script src="script.js" defer></script>
+</body>
+</html>

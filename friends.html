@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Друзья</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Мои друзья</h1>
+  
+  <nav>
+  <input type="checkbox" id="burger" class="burger-checkbox">
+  <label for="burger" class="burger-label" aria-label="Открыть меню">☰</label>
+  <ul>
+    <li><a href="index.html">Главная</a></li>
+    <li><a href="about.html">Обо мне</a></li>
+    <li><a href="friends.html">Друзья</a></li>
+    <li><a href="hobbies.html">Увлечения</a></li>
+    <li><a href="group.html">Группа</a></li>
+    <li><a href="sps.html">СПС</a></li>
+  </ul>
+</nav>
+</header>
+<main>
+
+<section>
+  <h2>Мои друзья</h2>
+  <img src="images/friend.jpg" alt="Фотография моих друзей">
+  <div class="friends">
+    <article class="friends-card"><h3>Азиза</h3><p>Азиза изучает турецкий язык, занимается вязанием, любит биологию.</p></article>
+    <article class="friends-card"><h3>Робия</h3><p>Робия увлекается кулинарией и любит путешествия, она профессиональный фотограф.</p></article>
+    <article class="friends-card"><h3>Альбина</h3><p>Альбина интересуется модой, любит писать стихи и увлекается чтением.</p></article>
+  </div>
+  <div class="add-friend-panel">
+    <h3>Добавить друга</h3>
+    <label for="new-friend-name">Имя нового друга:</label>
+    <input type="text" id="new-friend-name" placeholder="Введите имя">
+    <button type="button" id="add-friend-button">Добавить друга</button>
+    <p id="friend-message" class="form-success" aria-live="polite"></p>
+  </div>
+</section>
+<section><h2>Контакты друзей</h2>
+  <div class="table-wrapper"><table>
+    <caption>Контактная информация</caption>
+    <thead><tr><th>Имя</th><th>Телефон</th><th>Email</th></tr></thead>
+    <tbody>
+      <tr><td>Азиза</td><td>+7 (928) 865-65-09</td><td>zm.zmzttt7@gmail.com</td></tr>
+      <tr><td>Робия</td><td>+7 (904) 252-63-85</td><td>r.robiee@gmail.com</td></tr>
+      <tr><td>Альбина</td><td>+7 (938) 456-37-65</td><td>bina86879@gmail.com</td></tr>
+    </tbody>
+  </table></div>
+</section>
+<aside><h2>Интересный факт</h2><p>Мы часто вместе собираемся в различные поездки.</p></aside>
+
+</main>
+<footer><p>© 2026 Мой личный сайт</p>  <div class="footer-tools">
+    <button type="button" id="theme-toggle" class="small-button">🌙 Тёмная тема</button>
+    <span class="clock-label">Текущее время: <time id="site-clock">--:--:--</time></span>
+  </div>
+</footer>
+  <script src="script.js" defer></script>
+</body>
+</html>
