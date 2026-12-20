@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 
 # После публикации замените адрес ниже на фактический URL сайта.
-Sitemap: https://USERNAME.github.io/REPOSITORY/sitemap.xml
+Sitemap: https://totorkulova.github.io/frontend-portfolio/
